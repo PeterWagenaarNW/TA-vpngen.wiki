@@ -1,7 +1,7 @@
 # TA-vpngen
 VPN Lookup generator for Splunk
 
-This app works a lot like the great [https://github.com/doksu/TA-asngen](TA-asngen) by [https://github.com/doksu](@doksu). It provides a generating command `vpngen`, which downloads the list of VPN/datacenter IP's from https://github.com/ejrv/VPNs/ and then generates a table from the list which can be used as a lookup. As with TA-asngen, IPv6 is not supported.
+This app works a lot like the great [TA-asngen](https://github.com/doksu/TA-asngen) by [@doksu](https://github.com/doksu)(@doksu). It provides a generating command `vpngen`, which downloads the list of VPN/datacenter IP's from https://github.com/ejrv/VPNs/ and then generates a table from the list which can be used as a lookup. As with TA-asngen, IPv6 is not supported.
 
 TA-vpngen has a scheduled search which automatically updates the 'vpn' lookup daily. It's a standard csv lookup and can be used like so:
 
